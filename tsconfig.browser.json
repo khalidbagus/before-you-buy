@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable", "WebWorker"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true
+  },
+  "include": [
+    "src/shared/**/*.ts",
+    "src/contracts/**/*.ts",
+    "src/domain/**/*.ts",
+    "src/application/**/*.ts",
+    "src/graph/executor.ts",
+    "src/graph/repository.ts",
+    "src/graph/base-graph-repository.ts",
+    "src/graph/schema.ts",
+    "src/graph/seed-plan.ts",
+    "src/graph/types/**/*.ts",
+    "src/graph/queries/**/*.ts",
+    "src/graph/wasm/**/*.ts",
+    "src/runtime/**/*.ts",
+    "data/catalog/**/*.ts"
+  ],
+  "exclude": [
+    "src/application/advisor/providers/index.ts",
+    "src/application/advisor/providers/openai-provider.ts"
+  ]
+}

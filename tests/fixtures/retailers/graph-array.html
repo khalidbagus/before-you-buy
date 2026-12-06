@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>MatterCam Outdoor (@graph JSON-LD) — TechMart Demo (Synthetic Fixture)</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#mfg-meshvision",
+        "name": "MeshVision Demo"
+      },
+      {
+        "@type": "Product",
+        "@id": "#product-mco",
+        "name": "MatterCam Outdoor",
+        "brand": { "@id": "#mfg-meshvision" },
+        "model": "MCO-410",
+        "sku": "TM-MCO-410",
+        "offers": { "@id": "#offer-mco" }
+      },
+      {
+        "@type": "Offer",
+        "@id": "#offer-mco",
+        "price": "149.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "seller": { "@type": "Organization", "name": "TechMart Demo" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body style="font-family: system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 16px;">
+  <div style="background: #FEF3C7; border: 1px solid #D97706; padding: 8px 12px; border-radius: 6px; font-size: 13px;">
+    <strong>Synthetic Demonstration Retailer Page — Not a Real Store</strong>
+  </div>
+  <h1>MatterCam Outdoor</h1>
+  <p>Brand: MeshVision Demo &middot; Model: MCO-410</p>
+  <p data-testid="product-price" style="font-size: 24px; font-weight: bold;">$149.00</p>
+</body>
+</html>

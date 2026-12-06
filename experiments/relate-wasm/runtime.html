@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BeforeYouBuy — M8-W2 Production Intelligence Runtime Harness</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        margin: 0;
+        padding: 24px;
+        max-width: 1080px;
+        margin-inline: auto;
+      }
+      pre {
+        overflow-x: auto;
+        font-size: 12px;
+        padding: 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+      }
+      .controls {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 16px;
+      }
+      button {
+        padding: 8px 14px;
+        border-radius: 6px;
+        border: 1px solid #64748b;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>BeforeYouBuy — M8-W2 Browser Intelligence Runtime Harness</h1>
+    <p>Uses production <code>WorkerIntelligenceClient</code> + <code>intelligence.worker.ts</code> (No Fastify).</p>
+    <div id="w2-state" data-testid="w2-state">NOT_STARTED</div>
+    <div class="controls">
+      <button id="btn-w2-init" type="button">Initialize Runtime</button>
+      <button id="btn-w2-dispose" type="button">Dispose Runtime</button>
+    </div>
+    <pre id="w2-output" data-testid="w2-output">{}</pre>
+    <script type="module" src="/src/runtime-harness.ts"></script>
+  </body>
+</html>

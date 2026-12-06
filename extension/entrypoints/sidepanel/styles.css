@@ -1,0 +1,270 @@
+:root {
+  --forest: #123c35;
+  --forest-hover: #0e2f2a;
+  --teal: #0d9488;
+  --teal-soft: #e6f6f4;
+  --canvas: #f6f7f4;
+  --surface: #ffffff;
+  --ink: #172622;
+  --muted: #465b54;
+  --border: #dce4df;
+  --amber-bg: #fef3c7;
+  --amber-ink: #92400e;
+  --rose-bg: #fee2e2;
+  --rose-ink: #991b1b;
+  --emerald-bg: #dcfce7;
+  --emerald-ink: #166534;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  min-width: 320px;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.sp-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.sp-banner {
+  background: var(--forest);
+  color: #ffffff;
+  font-size: 11px;
+  text-align: center;
+  padding: 5px 10px;
+}
+
+.sp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 12px;
+}
+
+.sp-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sp-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.sp-tagline {
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.sp-main {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sp-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.sp-card-tinted {
+  background: var(--teal-soft);
+  border-color: rgba(13, 148, 136, 0.35);
+}
+
+.sp-section-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+.sp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.sp-pill-ok {
+  background: var(--emerald-bg);
+  color: var(--emerald-ink);
+}
+
+.sp-pill-warn {
+  background: var(--amber-bg);
+  color: var(--amber-ink);
+}
+
+.sp-pill-bad {
+  background: var(--rose-bg);
+  color: var(--rose-ink);
+}
+
+.sp-pill-info {
+  background: var(--teal-soft);
+  color: var(--forest);
+}
+
+.sp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.sp-btn:hover:not(:disabled) {
+  border-color: var(--teal);
+}
+
+.sp-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.sp-btn-primary {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #ffffff;
+}
+
+.sp-btn-primary:hover:not(:disabled) {
+  background: var(--forest-hover);
+}
+
+.sp-btn-full {
+  width: 100%;
+}
+
+.sp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.sp-field label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.sp-input,
+.sp-select {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  padding: 6px 8px;
+}
+
+.sp-money {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.sp-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.sp-segmented {
+  display: inline-flex;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--canvas);
+  padding: 2px;
+  gap: 2px;
+}
+
+.sp-segmented button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sp-segmented button[aria-pressed="true"] {
+  background: var(--forest);
+  color: #ffffff;
+}
+
+.sp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sp-list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--canvas);
+  border: 1px solid var(--border);
+  font-size: 12px;
+}
+
+.sp-muted {
+  color: var(--muted);
+  font-size: 11px;
+}

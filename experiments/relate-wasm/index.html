@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BeforeYouBuy — M8-W0 Relate WASM Proof of Concept</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 24px;
+        max-width: 1080px;
+        margin-inline: auto;
+        line-height: 1.5;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        border-bottom: 1px solid #cbd5e1;
+        padding-bottom: 12px;
+        margin-bottom: 20px;
+      }
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 16px;
+      }
+      button {
+        padding: 8px 14px;
+        border-radius: 6px;
+        border: 1px solid #64748b;
+        cursor: pointer;
+        font-weight: 500;
+      }
+      .panel {
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        padding: 14px;
+        margin-bottom: 16px;
+      }
+      pre {
+        overflow-x: auto;
+        font-size: 12px;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>BeforeYouBuy — M8-W0 Relate WASM PoC</h1>
+        <p>Isolated Dedicated Module Worker + OPFS Diagnostic Harness (No Fastify Backend)</p>
+      </div>
+      <div id="status-badge" data-testid="status-badge">UNINITIALIZED</div>
+    </header>
+
+    <div class="controls">
+      <button id="btn-init-memory" type="button">Init In-Memory</button>
+      <button id="btn-init-opfs" type="button">Init OPFS (byb_w0_poc)</button>
+      <button id="btn-run-fixtures" type="button">Run F2–F7 Fixtures</button>
+      <button id="btn-get-graph" type="button">Get MatterCam Graph DTO</button>
+      <button id="btn-tx" type="button">Run G1–G3 Tx Experiments</button>
+      <button id="btn-dispose" type="button">Dispose Worker DB</button>
+    </div>
+
+    <div class="panel">
+      <h2>Worker Status</h2>
+      <pre id="status-output" data-testid="status-output">{}</pre>
+    </div>
+
+    <div class="panel">
+      <h2>Diagnostic Output</h2>
+      <pre id="diagnostic-output" data-testid="diagnostic-output">Ready.</pre>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
